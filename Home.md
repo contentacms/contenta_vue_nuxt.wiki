@@ -2,7 +2,7 @@ Welcome to the contenta_vue_nuxt wiki!
 
 # Dev GUIDELINES
 
-First make sure to Read the readme : https://github.com/contentacms/contenta_vue_nuxt#objectives-guidelines--what-are-we-doing-and-why--
+Please first make sure to read project objectives; as dev guidelines are built upon that :  https://github.com/contentacms/contenta_vue_nuxt#objectives-guidelines--what-are-we-doing-and-why--
 
 * components pages are responsible to fetch all datas ( deserving to be indexed by Search Engines) from [contenta public API](https://dev-contentacms.pantheonsite.io/api/)
 * Pages components fetch data via "services" located in "services" directory
