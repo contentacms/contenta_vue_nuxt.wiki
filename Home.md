@@ -42,6 +42,8 @@ export default {
 
 ## Components
 
+See "components" directory
+
 ## view modes
 
 I borrowed "view mode" concept from Drupal : 
