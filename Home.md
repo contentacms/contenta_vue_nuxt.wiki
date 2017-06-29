@@ -10,7 +10,7 @@ Please first make sure to read project objectives; as dev guidelines are built u
 * components children should events up if needed
 * a store may be added if it is required by components communication and if events are not a good answer. But "pure" components and internal state is preferred when possible for unit testing (and reusability betweenpages) purposes
 * Each component SHOULD have a corresponding unit test in "test" directory
-* NOT OVER-ENGINEERING : we want to convince people that this is awesome to build Drupal Healdess site With Vue.js ! 
+* NO OVER-ENGINEERING : we want to convince people that this is awesome to build Drupal Healdess site With Vue.js ! 
 
 ## Page Components
 
