@@ -15,15 +15,13 @@ Please first make sure to read project objectives; as dev guidelines are built u
 ## Page Components
 
 Page components are special components located in "pages" directory. They are server side rendered automatically by Nuxt, making our application content crawlable by search engines.
-Pages should be a composition of children components, and should pass them data they need.
+Pages fetch content from contenta API and should be a composition of existing components, passing them data they need. 
 
-This is illustrated by this very simple example displaying a recipe page : 
+This is illustrated by this very simple example displaying a recipe page : recipeAsDetail component is easy to unit test because it only needs a recipe passed as a prop.
 
 ```html
 <template>
-  <div class="container">
    <RecipeAsDetail :recipe="recipe" />
-  </div>
 </template>
 
 <script>
