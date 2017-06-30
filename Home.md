@@ -1,4 +1,4 @@
-Welcome to the contenta_vue_nuxt wiki!
+Welcome to the contenta_vue_nuxt wiki! And please contribute if you wish, this is only a starting point
 
 # Dev GUIDELINES
 
