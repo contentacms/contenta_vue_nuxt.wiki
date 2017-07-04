@@ -1,16 +1,16 @@
-Welcome to the contenta_vue_nuxt wiki! And please contribute if you wish, this is only a starting point
+Welcome to the contenta_vue_nuxt wiki! 
 
 # Dev GUIDELINES
 
-Please first make sure to read project objectives; as dev guidelines are built upon that :  https://github.com/contentacms/contenta_vue_nuxt#objectives-guidelines--what-are-we-doing-and-why--
+Please first make sure to read project objectives :  https://github.com/contentacms/contenta_vue_nuxt#objectives-guidelines--what-are-we-doing-and-why--
 
-* components pages are responsible to fetch all datas ( deserving to be indexed by Search Engines) from [contenta public API](https://dev-contentacms.pantheonsite.io/api/)
+* components pages are responsible to fetch all datas (deserving to be indexed by Search Engines) from [contenta public API](https://dev-contentacms.pantheonsite.io/api/)
 * Pages components fetch data via "services" located in "services" directory
-* Fetched datas MUST flows down from pages components to components children (one way data flow )
+* Fetched datas MUST flows down from pages components to pure components children (one way data flow )
 * components children should events up if needed
-* a store may be added if it is required by components communication and if events are not a good answer. But "pure" components and internal state is preferred when possible for unit testing (and reusability betweenpages) purposes
+* a store may be added if it is required by components communication and if events are not a good answer. But "pure" components and internal state is preferred when possible for unit testing and purposes
 * Each component SHOULD have a corresponding unit test in "test" directory
-* NO OVER-ENGINEERING : we want to convince people that this is awesome to build Drupal Healdess site With Vue.js ! 
+* NO OVER-ENGINEERING : we want to convince people that this is awesome to build a Drupal Healdess site With Vue.js ! 
 
 ## Page Components
 
