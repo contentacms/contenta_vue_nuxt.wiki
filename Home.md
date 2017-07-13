@@ -2,22 +2,18 @@ Welcome to the contenta_vue_nuxt wiki!
 
 # Dev GUIDELINES
 
-Please first make sure to read project objectives :  https://github.com/contentacms/contenta_vue_nuxt#objectives-guidelines--what-are-we-doing-and-why--
+We focusing on creating "pure" components, easy to unit test : "props down, events up". store/index.js (a vuex store) is used when events or internal component state is not sufficient to solve an issue.
 
-* components pages are responsible to fetch all datas (deserving to be indexed by Search Engines) from [contenta public API](https://dev-contentacms.pantheonsite.io/api/)
+* Components pages are some containers **only** responsible to **fetch** all datas deserving to be indexed by Search Engines from [contenta public API](https://dev-contentacms.pantheonsite.io/api/) in asyncData(). They then pass all data as props to a child component. 
 * Pages components fetch data via "services" located in "services" directory
 * Fetched datas MUST flows down from pages components to pure components children (one way data flow )
-* components children should events up if needed
-* a store may be added if it is required by components communication and if events are not a good answer. But "pure" components and internal state is preferred when possible for unit testing and purposes
-* Each component SHOULD have a corresponding unit test in "test" directory
-* NO OVER-ENGINEERING : we want to convince people that this is awesome to build a Drupal Healdess site With Vue.js ! 
+* Components children should events up to parent component if needed
+* If component state and events are not enough, use the store from "store/index.js" for cross-components communication.
+* Each component should have a corresponding unit test in "test" directory. 
 
-## Page Components
+## Page Components container example
 
-Page components are special components located in "pages" directory. They are server side rendered automatically by Nuxt, making our application content crawlable by search engines.
-Pages fetch content from contenta API and should be a composition of existing components, passing them data they need. 
-
-This is illustrated by this very simple example displaying a recipe page : recipeAsDetail component is easy to unit test because it only needs a recipe passed as a prop.
+Example of pages/recipes/_id.vue displaying a recipe page : 
 
 ```html
 <template>
@@ -37,19 +33,16 @@ export default {
 </script>
 
 ```
-
-## Components
-
-See "components" directory
-
 ## view modes
 
-I borrowed "view mode" concept from Drupal : 
-component "recipeAsTeaser" display recipe as a teaser (title, image, description) and takes a recipe as an argument.
+I borrowed for now "view mode" concept from Drupal : 
+component "recipeAsTeaser" display recipe as a teaser with (title, image, description) and takes a recipe as an argument.
 "recipeAsDetail" display the full recipe detail.
 "recipesAsTeaser" is the same thing but for listing.
 
 ## Bulma
+
+[Bulma css](http://bulma.io/) is a light css framework used for grids and helpers classes. It has zero JavaScript so it is very easy to use with Vue.js.
 
 All components beginning with "Bulma" prefix are reusable components using bulma classes, to create a grid for example. Here is how to use bulma css ("Card")[http://bulma.io/documentation/components/card/] 
 
@@ -63,10 +56,6 @@ All components beginning with "Bulma" prefix are reusable components using bulma
       </div>
     </BulmaCard>
 ```
-
-## atomic 
-
-very small piece of design that is shared by a lot of places in the site, for example the "view more" button.
 
 
 
